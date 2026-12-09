@@ -180,7 +180,9 @@ PROGRAM
 </body>
 </html>
 OUTPUT
-![alt text](<Screenshot 2026-12-09 205352.png>)
+<img width="1920" height="1020" alt="Screenshot 2026-12-09 205352" src="https://github.com/user-attachments/assets/0b626b67-2059-4e74-ba9c-1f9e8c562848" />
+
+
 RESULT
 
 The program for creating slot timetable using basic HTML tags is executed successfully.
