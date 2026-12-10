@@ -28,6 +28,7 @@ STEP 6
 Execute the program using runserver command.
 
 PROGRAM
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -179,6 +180,7 @@ PROGRAM
 
 </body>
 </html>
+```
 OUTPUT
 <img width="1920" height="1020" alt="Screenshot 2026-12-09 205352" src="https://github.com/user-attachments/assets/0b626b67-2059-4e74-ba9c-1f9e8c562848" />
 
